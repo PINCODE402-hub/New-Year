@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before midnight: hello, 2027</title>
+<meta name="claude:search" content="An interactive New Year page. You answer questions about 2026, set big goals for 2027, then set off a surprise. A colorful night sky with fireworks.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="mute" class="alt" aria-pressed="false">Sound on</button>
+<canvas id="c" aria-hidden="true"></canvas>
+<main>
+<section id="start">
+  <h1>Before the clock strikes twelve</h1>
+  <p>Take two minutes to remember your year and dream up the next one. Stay to the end, because something is waiting.</p>
+  <p id="clock"></p>
+  <button data-go="past">Open my 2026</button>
+</section>
+
+<section id="past" hidden>
+  <h2>Look back at 2026</h2>
+  <label for="a">What are you proud of doing?</label><textarea id="a"></textarea>
+  <label for="b">What was hard, and you got through it anyway?</label><textarea id="b"></textarea>
+  <label for="d">Who made your year better?</label><textarea id="d"></textarea>
+  <button data-go="next">On to 2027</button>
+</section>
+
+<section id="next" hidden>
+  <h2>Now dream big for 2027</h2>
+  <label for="g1">A goal that scares you a little</label><textarea id="g1"></textarea>
+  <label for="g2">Something you want to learn or make</label><textarea id="g2"></textarea>
+  <label for="g3">One small step you can take in January</label><textarea id="g3"></textarea>
+  <p id="note" role="status"></p>
+  <button id="boom">Light the fuse</button>
+</section>
+
+<section id="show" hidden aria-live="polite">
+  <div id="letter"></div>
+  <button id="gift">🎁 Open your mystery gift</button>
+  <p id="prize" role="status"></p>
+  <button id="save">Save my letter</button><button id="again">More fireworks</button><button class="alt" id="redo">Start over</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
